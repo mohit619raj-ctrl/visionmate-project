@@ -1,0 +1,13 @@
+ultralytics
+torch
+torchvision
+opencv-python
+numpy
+Pillow
+gradio
+transformers
+accelerate
+timm
+safetensors
+huggingface-hub
+matplotlib
